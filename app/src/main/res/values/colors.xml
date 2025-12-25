@@ -1,0 +1,12 @@
+<resources>
+    <color name="primary">#4A6CF7</color>
+    <color name="primary_dark">#3546C5</color>
+    <color name="accent">#FF9800</color>
+
+    <color name="bg_light">#F5F7FB</color>
+    <color name="card_bg">#FFFFFF</color>
+
+    <color name="priority_high">#FFE5E5</color>
+    <color name="priority_medium">#FFF3E0</color>
+    <color name="priority_low">#E8F5E9</color>
+</resources>
